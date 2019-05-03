@@ -8,19 +8,23 @@ Designed by James Alexander Elam
 5. [Example Sequence Diagram](#sequence-diagram)
 
 ## Use Cases
+[Ordering System Use Cases Document](https://livemaryvilleedu-my.sharepoint.com/:w:/g/personal/jelam1_live_maryville_edu/Eanfv66mG9JMgsH-RVszG3sB1crPWy3rmo3CWWSm_cqOWg?e=bYcBqL)
 
 ## Sketches
 Guest User Homepage
-![](https://livemaryvilleedu-my.sharepoint.com/:i:/g/personal/jelam1_live_maryville_edu/EUSFMi-GP_5Dg_YEYdyPRaABEKVBG24o_NwfDr7M8uiNVg?e=gQqX6U)
+![Guest](https://i.imgur.com/2rEWXWn.png)
 
 Registered User Homepage
-![](https://livemaryvilleedu-my.sharepoint.com/:i:/g/personal/jelam1_live_maryville_edu/EeBk3QAGQixEmznAgywwZwcB9GA_roJqjrSOLa-wVnHuJQ?e=vqvAAl)
+![](https://i.imgur.com/zhSZNag.png)
 
 Admin Homepage
-![](https://livemaryvilleedu-my.sharepoint.com/:i:/g/personal/jelam1_live_maryville_edu/EWcOeL6tMk5FkmODBYCQ7wgB6LzlJ-kmf-FdmwqdxkATjw?e=gosYHO)
+![](https://i.imgur.com/RxYA3w3.png)
+
+Homepage Guest/Registered/Admin
+![Homepage](https://i.imgur.com/0BWxC6Z.png)
 
 ## Architecture Diagram
-
+![](https://i.imgur.com/S7Fj0FE.png)
 ## Class Diagrams
 
 ## Sequence Diagram
