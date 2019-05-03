@@ -4,7 +4,7 @@ Designed by James Alexander Elam
 1. [Use Cases](#use-cases)
 2. [Sketches](#Sketches)
 3. [Architecture Diagram](#architecture-diagram)
-4. [Class Diagrams](#class-diagram)
+4. [Class Diagrams](#class-diagrams)
 5. [Example Sequence Diagram](#sequence-diagram)
 
 ## Use Cases
